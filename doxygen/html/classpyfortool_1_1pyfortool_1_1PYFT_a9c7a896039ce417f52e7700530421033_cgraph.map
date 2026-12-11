@@ -1,15 +1,10 @@
 <map id="pyfortool.pyfortool.PYFT.close" name="pyfortool.pyfortool.PYFT.close">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,87,221,112"/>
-<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a5ce15a70bc7948feff004ffcf1787584" title=" " alt="" coords="284,50,503,90"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,85,270,80,271,86,222,91"/>
-<area shape="rect" id="Node000006" href="$classpyfortool_1_1pyfortool_1_1PYFT.html#a301483ba888c26661c8f023085312d70" title=" " alt="" coords="269,115,517,140"/>
-<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="222,107,256,111,255,116,221,113"/>
-<area shape="rect" id="Node000003" href="$classpyfortool_1_1scope_1_1ElementView.html#a1dbaf54daab3dba3a8d608ab623ca736" title=" " alt="" coords="565,29,805,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="503,57,551,52,552,57,503,62"/>
-<area shape="rect" id="Node000005" href="$classpyfortool_1_1scope_1_1PYFTscope.html#afcd42c5faa043bd829b59f482116849f" title=" " alt="" coords="570,79,801,119"/>
-<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="503,78,556,84,556,89,503,84"/>
-<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="641,31,631,21,636,11,655,5,685,3,725,7,735,12,739,18,735,20,732,16,723,12,685,8,656,10,640,15,637,20,645,27"/>
-<area shape="rect" id="Node000004" href="$classpyfortool_1_1scope_1_1ElementView.html#a7a1db7bc1c5100e0e9b813edf25d9239" title=" " alt="" coords="853,22,1069,62"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="805,48,839,48,839,54,805,54"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="853,36,819,36,819,30,853,31"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,60,221,88"/>
+<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a5ce15a70bc7948feff004ffcf1787584" title=" " alt="" coords="283,21,502,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,59,271,56,265,57,222,65"/>
+<area shape="rect" id="Node000004" href="$classpyfortool_1_1pyfortool_1_1PYFT.html#a301483ba888c26661c8f023085312d70" title=" " alt="" coords="269,89,516,117"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="221,83,256,88,250,89,221,88"/>
+<area shape="rect" id="Node000003" href="$classpyfortool_1_1scope_1_1ElementView.html#a1dbaf54daab3dba3a8d608ab623ca736" title=" " alt="" coords="564,29,803,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="502,41,551,43,546,43,502,46"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="634,28,626,20,633,11,652,5,684,3,718,5,738,15,733,14,717,10,684,8,653,10,636,15,632,20,639,30"/>
 </map>

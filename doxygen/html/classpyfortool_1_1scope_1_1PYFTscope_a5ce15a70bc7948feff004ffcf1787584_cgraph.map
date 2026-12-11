@@ -1,11 +1,6 @@
 <map id="pyfortool.scope.PYFTscope.getFileName" name="pyfortool.scope.PYFTscope.getFileName">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,51,224,91"/>
-<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1ElementView.html#a1dbaf54daab3dba3a8d608ab623ca736" title=" " alt="" coords="272,29,512,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,57,258,53,259,59,224,62"/>
-<area shape="rect" id="Node000004" href="$classpyfortool_1_1scope_1_1PYFTscope.html#afcd42c5faa043bd829b59f482116849f" title=" " alt="" coords="277,79,507,119"/>
-<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="224,80,263,84,263,89,224,85"/>
-<area shape="poly" id="edge4_Node000002_Node000002" title=" " alt="" coords="348,31,338,21,343,11,361,5,392,3,431,7,442,12,446,18,441,20,439,16,430,12,392,8,362,10,347,15,343,20,352,27"/>
-<area shape="rect" id="Node000003" href="$classpyfortool_1_1scope_1_1ElementView.html#a7a1db7bc1c5100e0e9b813edf25d9239" title=" " alt="" coords="560,22,776,62"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="512,48,546,48,546,54,512,54"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="560,36,525,36,525,30,560,31"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,21,224,66"/>
+<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1ElementView.html#a1dbaf54daab3dba3a8d608ab623ca736" title=" " alt="" coords="272,29,511,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,41,259,43,253,43,224,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="344,28,337,20,343,11,361,5,391,3,424,5,443,14,437,14,422,10,391,8,362,10,346,15,342,20,349,30"/>
 </map>

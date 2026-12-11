@@ -1,11 +1,9 @@
 <map id="pyfortool.tree.Tree._build" name="pyfortool.tree.Tree._build">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,35,152,75"/>
-<area shape="rect" id="Node000002" href="$classpyfortool_1_1tree_1_1Tree.html#a429892e9b0cead0831a06c32e79a4a73" title=" " alt="" coords="225,5,372,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,42,212,34,212,40,153,48"/>
-<area shape="rect" id="Node000004" href="$classpyfortool_1_1tree_1_1Tree.html#ae9bcd3133e1b2a82a503a7618d485ff0" title=" " alt="" coords="200,70,397,95"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="153,61,187,66,186,71,152,67"/>
-<area shape="rect" id="Node000003" href="$namespacepyfortool_1_1pyfortool.html#acbe5a929c8a87ec2c2de7ccfa9e54b4e" title=" " alt="" coords="445,13,708,38"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="372,23,431,23,431,28,372,28"/>
-<area shape="rect" id="Node000005" href="$classpyfortool_1_1tree_1_1Tree.html#a867c6bc9b5efaf15a8d74f3dc3c8f9ec" title=" " alt="" coords="491,70,663,95"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="397,80,477,80,477,85,397,85"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,151,81"/>
+<area shape="rect" id="Node000002" href="$classpyfortool_1_1tree_1_1Tree.html#a429892e9b0cead0831a06c32e79a4a73" title=" " alt="" coords="224,5,370,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,46,211,39,206,41,152,51"/>
+<area shape="rect" id="Node000004" href="$classpyfortool_1_1tree_1_1Tree.html#ae9bcd3133e1b2a82a503a7618d485ff0" title=" " alt="" coords="199,74,395,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="151,65,186,72,180,73,151,71"/>
+<area shape="rect" id="Node000003" href="$namespacepyfortool_1_1pyfortool.html#a0fce51b76425bc70dd9cd43ba1c401a1" title=" " alt="" coords="443,14,705,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="370,25,430,27,425,28,370,30"/>
 </map>

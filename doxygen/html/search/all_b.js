@@ -11,12 +11,11 @@ var searchData=
   ['getfullcontent_8',['getFullContent',['../classpyfortool_1_1tree_1_1Tree.html#a134feca63a36a6712cbcb1be09406442',1,'pyfortool::tree::Tree']]],
   ['getparent_9',['getParent',['../classpyfortool_1_1scope_1_1PYFTscope.html#aaac539e9a11df3a3349dbc111417ab46',1,'pyfortool::scope::PYFTscope']]],
   ['getparentscopenode_10',['getParentScopeNode',['../classpyfortool_1_1scope_1_1PYFTscope.html#ad25a8992fc91d2790e3c8f80509487db',1,'pyfortool::scope::PYFTscope']]],
-  ['getparseroptions_11',['getParserOptions',['../namespacepyfortool_1_1scripting.html#a4ca13b7e3b883248c46c9a1619022908',1,'pyfortool::scripting']]],
-  ['getscopenode_12',['getScopeNode',['../classpyfortool_1_1scope_1_1PYFTscope.html#a0c46d1f7578c894bbfeffe364803a0c0',1,'pyfortool::scope::PYFTscope']]],
-  ['getscopepath_13',['getScopePath',['../classpyfortool_1_1scope_1_1PYFTscope.html#a6718f6527b3accd50885119371e2d9d5',1,'pyfortool::scope::PYFTscope']]],
-  ['getscopes_14',['getScopes',['../classpyfortool_1_1scope_1_1PYFTscope.html#a54ea793c9bd82d8f4e568d1e46bdf6df',1,'pyfortool::scope::PYFTscope']]],
-  ['getsiblings_15',['getSiblings',['../classpyfortool_1_1scope_1_1PYFTscope.html#ac0c07b89504bd5240f8e32176622f95f',1,'pyfortool::scope::PYFTscope']]],
-  ['getting_20help_16',['Getting Help',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2CONTRIBUTING.html#autotoc_md179',1,'']]],
-  ['gpu_20directives_17',['openacc.py - GPU Directives',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2modules.html#autotoc_md122',1,'']]],
-  ['guide_18',['guide',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2architecture.html',1,'Architecture Guide'],['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2testing.html',1,'Testing Guide'],['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2Documentation.html',1,'User&apos;s Guide']]]
+  ['getscopenode_11',['getScopeNode',['../classpyfortool_1_1scope_1_1PYFTscope.html#a0c46d1f7578c894bbfeffe364803a0c0',1,'pyfortool::scope::PYFTscope']]],
+  ['getscopepath_12',['getScopePath',['../classpyfortool_1_1scope_1_1PYFTscope.html#a6718f6527b3accd50885119371e2d9d5',1,'pyfortool::scope::PYFTscope']]],
+  ['getscopes_13',['getScopes',['../classpyfortool_1_1scope_1_1PYFTscope.html#a54ea793c9bd82d8f4e568d1e46bdf6df',1,'pyfortool::scope::PYFTscope']]],
+  ['getsiblings_14',['getSiblings',['../classpyfortool_1_1scope_1_1PYFTscope.html#ac0c07b89504bd5240f8e32176622f95f',1,'pyfortool::scope::PYFTscope']]],
+  ['getting_20help_15',['Getting Help',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2CONTRIBUTING.html#autotoc_md179',1,'']]],
+  ['gpu_20directives_16',['openacc.py - GPU Directives',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2modules.html#autotoc_md122',1,'']]],
+  ['guide_17',['Guide',['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2architecture.html',1,'Architecture Guide'],['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2developer_2testing.html',1,'Testing Guide'],['../md__2home_2runner_2work_2pyfortool_2pyfortool_2doc_2Documentation.html',1,'User&apos;s Guide']]]
 ];

@@ -1,6 +1,6 @@
 <map id="pyfortool.variables.Variables.removeVar" name="pyfortool.variables.Variables.removeVar">
-<area shape="rect" id="Node000001" title=" " alt="" coords="316,29,600,55"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="515,22,514,17,504,12,458,8,423,10,405,15,401,20,410,27,407,31,396,21,401,11,422,5,458,3,506,7,518,13,520,20"/>
-<area shape="rect" id="Node000002" href="$classpyfortool_1_1variables_1_1Variables.html#ae46114b89dc670483d638236efeaedeb" title=" " alt="" coords="5,22,268,62"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="303,45,268,45,268,39,303,39"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="316,29,599,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="512,14,494,11,457,8,424,10,405,15,400,20,408,30,403,28,395,20,402,11,423,5,457,3,495,5,517,15"/>
+<area shape="rect" id="Node000002" href="$classpyfortool_1_1variables_1_1Variables.html#ae46114b89dc670483d638236efeaedeb" title=" " alt="" coords="5,21,268,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="297,43,268,46,268,41,303,43"/>
 </map>

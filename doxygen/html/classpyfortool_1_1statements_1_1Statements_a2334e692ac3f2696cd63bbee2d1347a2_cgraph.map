@@ -1,65 +1,56 @@
 <map id="pyfortool.statements.Statements.removePrints" name="pyfortool.statements.Statements.removePrints">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,162,297,202"/>
-<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1ElementView.html#a16495974c6c803a6a3582bce4c738133" title=" " alt="" coords="1025,29,1281,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,159,425,104,554,76,685,54,854,40,1012,36,1012,42,855,45,686,59,555,81,426,109,219,165"/>
-<area shape="rect" id="Node000005" href="$classpyfortool_1_1statements_1_1Statements.html#aca8c108f96b084947a9e094e41cd31ad" title=" " alt="" coords="345,311,637,351"/>
-<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="199,200,433,303,431,308,197,205"/>
-<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="1107,31,1097,21,1102,11,1121,5,1153,3,1195,7,1206,12,1210,18,1205,21,1203,16,1194,12,1153,8,1122,10,1106,15,1102,20,1111,27"/>
-<area shape="rect" id="Node000003" href="$classpyfortool_1_1scope_1_1ElementView.html#a7a1db7bc1c5100e0e9b813edf25d9239" title=" " alt="" coords="1905,97,2121,137"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1281,34,1403,32,1548,35,1704,45,1858,65,1905,76,1949,90,1948,95,1903,81,1857,70,1703,50,1548,40,1403,37,1281,39"/>
-<area shape="rect" id="Node000004" href="$classpyfortool_1_1scope_1_1ElementView.html#a1dbaf54daab3dba3a8d608ab623ca736" title=" " alt="" coords="2169,104,2409,129"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="2122,123,2156,123,2156,128,2122,128"/>
-<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="2169,110,2135,110,2135,105,2169,105"/>
-<area shape="poly" id="edge5_Node000004_Node000004" title=" " alt="" coords="2245,106,2235,96,2240,86,2259,79,2289,77,2329,81,2339,86,2343,92,2339,95,2336,90,2327,87,2289,83,2260,85,2244,90,2241,95,2249,102"/>
-<area shape="poly" id="edge39_Node000005_Node000005" title=" " alt="" coords="429,312,425,302,436,292,457,287,491,285,530,287,551,295,550,300,529,293,491,290,458,292,438,297,431,303,434,310"/>
-<area shape="rect" id="Node000006" href="$namespacepyfortool_1_1statements.html#a9472f2dbfd3dac27de7e4ba552a4567c" title=" " alt="" coords="750,311,913,351"/>
-<area shape="poly" id="edge8_Node000005_Node000006" title=" " alt="" coords="638,329,736,329,736,334,638,334"/>
-<area shape="rect" id="Node000007" href="$namespacepyfortool_1_1statements.html#a3ab0c344e7a3e5d50fdd668f1eb294e1" title=" " alt="" coords="750,375,913,415"/>
-<area shape="poly" id="edge9_Node000005_Node000007" title=" " alt="" coords="599,349,737,375,736,380,598,354"/>
-<area shape="rect" id="Node000008" href="$namespacepyfortool_1_1statements.html#a2aa730418d36ebcdf6d358e515c117aa" title=" " alt="" coords="750,439,913,479"/>
-<area shape="poly" id="edge10_Node000005_Node000008" title=" " alt="" coords="528,349,600,387,686,425,737,440,736,445,684,430,597,392,525,354"/>
-<area shape="rect" id="Node000009" href="$namespacepyfortool_1_1statements.html#a939c6c3a8604f46aab50a503b3bbedc9" title=" " alt="" coords="750,503,913,543"/>
-<area shape="poly" id="edge11_Node000005_Node000009" title=" " alt="" coords="513,350,584,419,633,457,686,489,737,507,735,512,684,494,630,461,581,423,509,354"/>
-<area shape="rect" id="Node000010" href="$classpyfortool_1_1scope_1_1PYFTscope.html#aaac539e9a11df3a3349dbc111417ab46" title=" " alt="" coords="1333,126,1552,166"/>
-<area shape="poly" id="edge12_Node000005_Node000010" title=" " alt="" coords="507,309,537,276,578,236,628,198,684,169,737,155,806,145,976,135,1159,134,1320,138,1319,143,1159,139,976,140,806,150,738,160,686,174,631,203,581,241,540,280,511,313"/>
-<area shape="rect" id="Node000013" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a0c46d1f7578c894bbfeffe364803a0c0" title=" " alt="" coords="722,247,941,287"/>
-<area shape="poly" id="edge18_Node000005_Node000013" title=" " alt="" coords="598,309,711,287,712,292,599,314"/>
-<area shape="rect" id="Node000020" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a6718f6527b3accd50885119371e2d9d5" title=" " alt="" coords="722,183,941,223"/>
-<area shape="poly" id="edge27_Node000005_Node000020" title=" " alt="" coords="525,309,597,270,684,233,711,224,712,230,686,238,600,275,528,314"/>
-<area shape="rect" id="Node000023" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ac0c07b89504bd5240f8e32176622f95f" title=" " alt="" coords="722,69,941,109"/>
-<area shape="poly" id="edge33_Node000005_Node000023" title=" " alt="" coords="504,309,532,270,573,220,625,169,684,125,713,111,715,116,687,130,628,173,577,224,536,273,508,313"/>
-<area shape="rect" id="Node000024" href="$classpyfortool_1_1statements_1_1Statements.html#a28647ad85abb3c3a1265cca131c95505" title=" " alt="" coords="685,591,977,631"/>
-<area shape="poly" id="edge36_Node000005_Node000024" title=" " alt="" coords="504,350,531,395,572,452,625,512,687,565,717,583,715,588,684,570,622,516,568,455,526,398,499,353"/>
-<area shape="poly" id="edge13_Node000010_Node000010" title=" " alt="" coords="1390,127,1386,116,1395,107,1414,101,1443,99,1476,102,1494,109,1492,114,1475,107,1443,105,1415,107,1398,112,1391,117,1395,125"/>
-<area shape="rect" id="Node000011" href="$classpyfortool_1_1scope_1_1ElementView.html#a094a527c283f07ffd1b2dc669ac2b219" title=" " alt="" coords="1611,104,1850,129"/>
-<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="1552,132,1598,128,1598,133,1553,138"/>
-<area shape="rect" id="Node000012" href="$classpyfortool_1_1scope_1_1PYFTscope.html#afcd42c5faa043bd829b59f482116849f" title=" " alt="" coords="1615,154,1846,194"/>
-<area shape="poly" id="edge17_Node000010_Node000012" title=" " alt="" coords="1553,154,1602,159,1601,164,1552,159"/>
-<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="1850,114,1892,114,1892,119,1850,119"/>
-<area shape="poly" id="edge16_Node000011_Node000011" title=" " alt="" coords="1685,106,1675,96,1680,86,1699,79,1731,77,1772,82,1783,87,1786,93,1781,95,1779,91,1770,87,1731,83,1700,85,1684,90,1681,95,1689,102"/>
-<area shape="rect" id="Node000014" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a54ea793c9bd82d8f4e568d1e46bdf6df" title=" " alt="" coords="1044,349,1263,389"/>
-<area shape="poly" id="edge19_Node000013_Node000014" title=" " alt="" coords="942,284,978,297,1003,312,1027,328,1063,342,1061,347,1024,332,1000,317,976,302,940,289"/>
-<area shape="rect" id="Node000015" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ac3277b30653d4e1636a745dcc588c41e" title=" " alt="" coords="1343,291,1542,331"/>
-<area shape="poly" id="edge20_Node000014_Node000015" title=" " alt="" coords="1254,346,1329,331,1330,336,1255,351"/>
-<area shape="rect" id="Node000018" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a0fe49a63a383a5bfbf0925e2ad34f4f4" title=" " alt="" coords="1329,356,1556,381"/>
-<area shape="poly" id="edge25_Node000014_Node000018" title=" " alt="" coords="1263,366,1315,366,1315,371,1263,371"/>
-<area shape="rect" id="Node000019" href="$classpyfortool_1_1tree_1_1Tree.html#a867c6bc9b5efaf15a8d74f3dc3c8f9ec" title=" " alt="" coords="1357,405,1529,431"/>
-<area shape="poly" id="edge26_Node000014_Node000019" title=" " alt="" coords="1263,385,1355,400,1354,406,1263,390"/>
-<area shape="rect" id="Node000016" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a1bd9f5a2cbe350bcc35b2a154000ed2d" title=" " alt="" coords="1631,293,1830,333"/>
-<area shape="poly" id="edge21_Node000015_Node000016" title=" " alt="" coords="1542,309,1617,309,1617,315,1542,314"/>
-<area shape="rect" id="Node000017" href="$classpyfortool_1_1scope_1_1ElementView.html#ad9a0aab987c0596f0178bfeb6f33f619" title=" " alt="" coords="1604,243,1857,268"/>
-<area shape="poly" id="edge22_Node000015_Node000017" title=" " alt="" coords="1542,289,1651,268,1652,273,1543,295"/>
-<area shape="poly" id="edge23_Node000017_Node000003" title=" " alt="" coords="1768,240,1856,204,1967,142,1970,146,1858,208,1770,245"/>
-<area shape="poly" id="edge24_Node000017_Node000017" title=" " alt="" coords="1685,245,1675,234,1680,224,1699,218,1731,216,1772,220,1783,225,1786,232,1781,234,1779,229,1770,225,1731,221,1700,223,1684,228,1681,234,1689,241"/>
-<area shape="poly" id="edge28_Node000020_Node000015" title=" " alt="" coords="922,221,1026,242,1330,292,1329,298,1025,247,921,226"/>
-<area shape="rect" id="Node000021" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ad25a8992fc91d2790e3c8f80509487db" title=" " alt="" coords="1044,183,1263,223"/>
-<area shape="poly" id="edge29_Node000020_Node000021" title=" " alt="" coords="941,201,1031,201,1031,206,941,206"/>
-<area shape="rect" id="Node000022" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a7bcc71141d6087f697b942f104c842b2" title=" " alt="" coords="1338,209,1547,249"/>
-<area shape="poly" id="edge32_Node000020_Node000022" title=" " alt="" coords="934,221,1026,233,1097,237,1153,237,1281,233,1324,231,1324,237,1281,238,1153,242,1097,242,1025,238,933,226"/>
-<area shape="poly" id="edge30_Node000021_Node000010" title=" " alt="" coords="1254,181,1327,166,1328,171,1255,186"/>
-<area shape="poly" id="edge31_Node000021_Node000022" title=" " alt="" coords="1263,210,1324,216,1324,221,1263,216"/>
-<area shape="poly" id="edge34_Node000023_Node000002" title=" " alt="" coords="940,70,1051,54,1052,59,941,76"/>
-<area shape="poly" id="edge35_Node000023_Node000010" title=" " alt="" coords="941,94,1282,125,1320,129,1319,134,1281,130,941,100"/>
-<area shape="poly" id="edge38_Node000024_Node000005" title=" " alt="" coords="788,594,736,574,684,546,632,502,585,453,516,365,520,361,589,449,635,498,687,541,739,569,790,589"/>
-<area shape="poly" id="edge37_Node000024_Node000024" title=" " alt="" coords="773,592,769,582,778,572,799,567,831,565,868,567,888,575,886,580,867,573,831,570,800,572,781,577,774,583,778,590"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,104,297,149"/>
+<area shape="rect" id="Node000002" href="$classpyfortool_1_1scope_1_1ElementView.html#a16495974c6c803a6a3582bce4c738133" title=" " alt="" coords="1023,30,1279,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,101,437,52,560,29,684,12,766,5,830,3,976,12,1068,26,1062,27,975,17,830,8,766,10,684,17,561,34,438,58,236,106"/>
+<area shape="rect" id="Node000003" href="$classpyfortool_1_1statements_1_1Statements.html#aca8c108f96b084947a9e094e41cd31ad" title=" " alt="" coords="345,240,636,285"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="209,147,421,233,416,236,209,152"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="1102,29,1095,21,1101,11,1120,5,1151,3,1185,6,1204,15,1199,15,1184,11,1151,9,1121,11,1104,16,1100,21,1108,30"/>
+<area shape="poly" id="edge34_Node000003_Node000003" title=" " alt="" coords="427,239,425,230,436,221,457,216,490,214,527,216,550,225,545,226,526,221,490,219,458,221,438,226,430,232,432,240"/>
+<area shape="rect" id="Node000004" href="$namespacepyfortool_1_1statements.html#a9472f2dbfd3dac27de7e4ba552a4567c" title=" " alt="" coords="748,310,911,354"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="603,283,736,312,731,313,603,288"/>
+<area shape="rect" id="Node000005" href="$namespacepyfortool_1_1statements.html#a3ab0c344e7a3e5d50fdd668f1eb294e1" title=" " alt="" coords="748,379,911,424"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="527,283,599,324,685,364,736,382,731,382,683,369,597,329,527,288"/>
+<area shape="rect" id="Node000006" href="$namespacepyfortool_1_1statements.html#a2aa730418d36ebcdf6d358e515c117aa" title=" " alt="" coords="748,448,911,493"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="511,282,583,358,631,399,685,434,736,455,730,455,683,438,628,403,579,362,509,288"/>
+<area shape="rect" id="Node000007" href="$namespacepyfortool_1_1statements.html#a939c6c3a8604f46aab50a503b3bbedc9" title=" " alt="" coords="748,518,911,562"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="504,283,532,331,571,391,623,452,653,479,685,503,709,515,736,527,731,526,707,520,683,508,650,483,620,455,567,394,527,334,502,288"/>
+<area shape="rect" id="Node000008" href="$classpyfortool_1_1scope_1_1PYFTscope.html#aaac539e9a11df3a3349dbc111417ab46" title=" " alt="" coords="1327,180,1545,225"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="603,237,684,225,854,211,1024,203,1314,201,1308,202,1024,208,854,216,684,231,604,242"/>
+<area shape="rect" id="Node000010" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a0c46d1f7578c894bbfeffe364803a0c0" title=" " alt="" coords="720,587,939,632"/>
+<area shape="poly" id="edge12_Node000003_Node000010" title=" " alt="" coords="500,283,524,343,561,422,586,463,615,503,648,541,686,572,709,588,704,587,682,577,645,544,611,507,582,466,557,424,519,345,498,288"/>
+<area shape="rect" id="Node000016" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a6718f6527b3accd50885119371e2d9d5" title=" " alt="" coords="720,240,939,285"/>
+<area shape="poly" id="edge21_Node000003_Node000016" title=" " alt="" coords="636,260,708,262,703,263,637,265"/>
+<area shape="rect" id="Node000019" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ac0c07b89504bd5240f8e32176622f95f" title=" " alt="" coords="720,120,939,165"/>
+<area shape="poly" id="edge28_Node000003_Node000019" title=" " alt="" coords="542,237,683,181,730,169,725,171,685,186,545,242"/>
+<area shape="rect" id="Node000020" href="$classpyfortool_1_1statements_1_1Statements.html#a28647ad85abb3c3a1265cca131c95505" title=" " alt="" coords="684,51,975,96"/>
+<area shape="poly" id="edge31_Node000003_Node000020" title=" " alt="" coords="520,238,591,178,635,145,683,117,741,99,736,101,685,122,638,150,594,182,524,242"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="1383,178,1381,170,1390,161,1408,156,1436,154,1466,156,1486,165,1480,165,1465,161,1436,159,1409,161,1392,166,1386,172,1387,181"/>
+<area shape="rect" id="Node000009" href="$classpyfortool_1_1scope_1_1ElementView.html#a094a527c283f07ffd1b2dc669ac2b219" title=" " alt="" coords="1600,189,1838,216"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="1545,200,1588,202,1582,203,1546,205"/>
+<area shape="poly" id="edge11_Node000009_Node000009" title=" " alt="" coords="1671,187,1663,180,1670,170,1688,164,1719,162,1753,165,1772,174,1767,174,1752,170,1719,167,1689,169,1673,174,1669,180,1676,189"/>
+<area shape="rect" id="Node000011" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a54ea793c9bd82d8f4e568d1e46bdf6df" title=" " alt="" coords="1042,520,1260,565"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="939,584,1024,569,1029,568,940,589"/>
+<area shape="rect" id="Node000012" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ac3277b30653d4e1636a745dcc588c41e" title=" " alt="" coords="1337,419,1534,464"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="1216,517,1354,470,1359,469,1217,522"/>
+<area shape="rect" id="Node000014" href="$classpyfortool_1_1scope_1_1ElementView.html#a89c405289af0dc051725cff3eb307576" title=" " alt="" coords="1893,411,2130,439"/>
+<area shape="poly" id="edge20_Node000011_Node000014" title=" " alt="" coords="1260,538,1381,532,1528,522,1687,504,1845,477,1905,461,1958,445,1963,444,1907,466,1846,483,1688,509,1528,527,1381,538,1260,543"/>
+<area shape="rect" id="Node000013" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a1bd9f5a2cbe350bcc35b2a154000ed2d" title=" " alt="" coords="1620,335,1818,380"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="1507,416,1592,389,1616,385,1621,384,1594,394,1508,421"/>
+<area shape="poly" id="edge19_Node000012_Node000014" title=" " alt="" coords="1535,457,1593,464,1719,472,1775,471,1845,464,1899,454,1948,444,1953,443,1900,460,1846,469,1775,476,1719,478,1593,469,1535,462"/>
+<area shape="rect" id="Node000015" href="$classpyfortool_1_1scope_1_1ElementView.html#ad9a0aab987c0596f0178bfeb6f33f619" title=" " alt="" coords="1593,427,1845,455"/>
+<area shape="poly" id="edge17_Node000012_Node000015" title=" " alt="" coords="1535,439,1580,441,1575,441,1535,444"/>
+<area shape="poly" id="edge16_Node000013_Node000014" title=" " alt="" coords="1818,378,1937,407,1931,407,1818,383"/>
+<area shape="poly" id="edge18_Node000015_Node000015" title=" " alt="" coords="1671,426,1663,418,1670,409,1688,403,1719,401,1753,403,1772,413,1767,412,1752,409,1719,406,1689,408,1673,413,1669,418,1676,428"/>
+<area shape="poly" id="edge22_Node000016_Node000012" title=" " alt="" coords="931,283,976,295,1180,355,1355,414,1350,414,1179,360,975,300,931,288"/>
+<area shape="rect" id="Node000017" href="$classpyfortool_1_1scope_1_1PYFTscope.html#ad25a8992fc91d2790e3c8f80509487db" title=" " alt="" coords="1042,240,1260,285"/>
+<area shape="poly" id="edge23_Node000016_Node000017" title=" " alt="" coords="939,260,1029,262,1024,263,940,265"/>
+<area shape="rect" id="Node000018" href="$classpyfortool_1_1scope_1_1PYFTscope.html#a7bcc71141d6087f697b942f104c842b2" title=" " alt="" coords="1332,275,1540,320"/>
+<area shape="poly" id="edge27_Node000016_Node000018" title=" " alt="" coords="939,283,1024,295,1176,302,1319,302,1314,303,1176,307,1023,300,939,288"/>
+<area shape="poly" id="edge24_Node000017_Node000008" title=" " alt="" coords="1260,237,1314,228,1309,229,1261,242"/>
+<area shape="poly" id="edge25_Node000017_Node000018" title=" " alt="" coords="1260,273,1319,283,1314,283,1261,279"/>
+<area shape="poly" id="edge26_Node000018_Node000014" title=" " alt="" coords="1540,287,1609,287,1687,291,1768,301,1846,320,1886,336,1923,357,1985,402,1980,401,1920,361,1883,341,1845,325,1767,306,1687,296,1609,292,1541,293"/>
+<area shape="poly" id="edge29_Node000019_Node000002" title=" " alt="" coords="932,117,975,105,1102,63,1098,65,976,110,934,122"/>
+<area shape="poly" id="edge30_Node000019_Node000008" title=" " alt="" coords="939,149,1279,181,1314,187,1309,188,1278,187,939,154"/>
+<area shape="poly" id="edge33_Node000020_Node000003" title=" " alt="" coords="681,98,635,128,589,163,549,198,518,231,514,227,545,195,585,159,632,123,686,95"/>
+<area shape="poly" id="edge32_Node000020_Node000020" title=" " alt="" coords="769,49,767,41,778,32,798,26,830,24,864,27,886,35,881,36,863,32,830,30,799,31,780,36,773,42,774,51"/>
 </map>
