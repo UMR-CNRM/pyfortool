@@ -1270,7 +1270,7 @@ class Variables():
                                 # At least one array bound is implicit
                                 varDesc = scope.varList.findVar(n2name(parent4.find('.//{*}N')))
                                 if varDesc is not None and varDesc['t'] is not None and \
-                                   'CHAR' not in varDesc['t']:  # module array or character
+                                   'CHAR' not in varDesc['t'].upper():  # module array or character
                                     lowerDecl, upperDecl = varDesc['as'][list(parent).index(sub)]
                                     if lowerDecl is None:
                                         lowerDecl = '1'
@@ -1530,7 +1530,7 @@ class Variables():
             for var in [var for var in scope.varList
                         if var['as'] is not None and
                         len(var['as']) > 0 and
-                        'CHARACTER' not in var['t'] and
+                        'CHARACTER' not in var['t'].upper() and
                         not (var['arg'] or var['allocatable'] or
                              var['pointer'] or var['result'])]:
                 # For all automatic arrays, which are not argument, not allocatable,
