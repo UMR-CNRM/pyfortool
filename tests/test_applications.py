@@ -474,3 +474,49 @@ END MODULE MODFOO
         assert 'CALL MZM_PHY(D, P2, P1)' in withParens
         # Necessary parenthesis are kept
         assert '=(P2(1:D%NIJT, 1:D%NKT)+P3(1:D%NIJT, 1:D%NKT))*P4' in withParens
+
+
+class TestMathFunctoBRFunc:
+    """Tests for the mathFunctoBRFunc method (power operator)."""
+
+    @staticmethod
+    def _transform(exponent):
+        code = f"""
+SUBROUTINE SUBFOO(X, Y)
+    REAL, INTENT(IN) :: X
+    REAL, INTENT(OUT) :: Y
+    Y = X**{exponent}
+END SUBROUTINE SUBFOO
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.mathFunctoBRFunc()
+            result = pft.fortran
+            pft.close()
+            return result
+
+    @pytest.mark.parametrize('exponent, power', [
+        ('2', 2), ('3', 3), ('4', 4), ('2.', 2), ('3.', 3), ('4.', 4),
+        ('2.0', 2), ('3.0', 3), ('4.0', 4), ('0.2E1', 2), ('2.D0', 2),
+        ('2._JPRB', 2), ('3_JPIM', 3),
+    ])
+    def test_integer_power(self, exponent, power):
+        """Literal exponents equal to 2, 3 or 4 are converted into BR_Pn."""
+        result = self._transform(exponent)
+        assert f'Y = BR_P{power}(X)' in result
+        assert 'BR_POW' not in result
+        assert 'MODI_BITREP' in result
+
+    @pytest.mark.parametrize('exponent', [
+        '0.3', '.3', '0.03', '00.3', '0.2', '0.02', '0.4', '0.04', '0.0004',
+        '0.30', '0.5', '1.5', '5', '5.', '1.', '0.', '22.',
+        '0.3E0', '3.E-1', '0.3D0', '0.3_JPRB', '0.5_8', '(0.3)', 'X',
+    ])
+    def test_real_power(self, exponent):
+        """Other exponents are converted into BR_POW, keeping the exponent unchanged."""
+        result = self._transform(exponent)
+        assert f'Y = BR_POW(X,{exponent})' in result
+        assert 'BR_P2' not in result and 'BR_P3' not in result and 'BR_P4' not in result

@@ -42,6 +42,25 @@ from pyfortool import NAMESPACE
 import pyfortool.pyfortool
 
 
+def _literalIntegerPower(literal, powerList):
+    """
+    Return the integer power n (as an int) if the Fortran literal constant represents
+    exactly one of the integer values listed in powerList, otherwise return None.
+    :param literal: text of a Fortran literal constant used as exponent
+                    (e.g. '2', '2.', '2.0', '0.2E1', '2._JPRB', '0.3', '3_JPIM', '0.3D0')
+    :param powerList: list of the integer powers accepted
+    """
+    # Remove the kind parameter (e.g. 2._JPRB, 3_JPIM, 0.5_8)
+    text = literal.strip().split('_')[0].upper().replace('D', 'E')
+    try:
+        value = float(text)
+    except ValueError:
+        return None
+    if value.is_integer() and int(value) in powerList:
+        return int(value)
+    return None
+
+
 # pylint: disable-next=unused-argument
 def _loopVarPHYEX(lowerDecl, upperDecl, lowerUsed, upperUsed, name, index):
     """
@@ -1400,10 +1419,12 @@ class Applications():
 
                     # Regarding the right part of pow(), build a new node expression :
                     #  If it is a number and check only for 2, 3 and 4 (e.g. A**2, B**3, D**4 etc)
+                    #  The literal value is used (not its digits): '2', '2.', '2.0', '2._JPRB'
+                    #  give BR_P2 whereas '0.2', '0.02' or '0.3E0' give BR_POW
+                    powerNumber = None
                     if tag(rightOfPow) == 'literal-E':
-                        # Handle '2.' and '2.0'
-                        powerNumber = int(alltext(rightOfPow).replace('.', ''))
-                        if powerNumber in powerBRList:
+                        powerNumber = _literalIntegerPower(alltext(rightOfPow), powerBRList)
+                        if powerNumber is not None:
                             # <f:named-E>
                             #   <f:N>
                             #     <f:n>BR_Pn</f:n>
@@ -1424,9 +1445,7 @@ class Applications():
                             elementLT.append(element)
                     # If the right part of pow() is not a number OR it is a number
                     # except 2, 3 or 4 (powerBRList)
-                    if tag(rightOfPow) != 'literal-E' or \
-                       (tag(rightOfPow) == 'literal-E' and
-                           int(alltext(rightOfPow).replace('.', '')) not in powerBRList):
+                    if powerNumber is None:
                         # <f:named-E>
                         #   <f:N>
                         #     <f:n>BR_POW</f:n>   or <f:n>BR_Pn</f:n>
