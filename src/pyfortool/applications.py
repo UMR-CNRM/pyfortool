@@ -831,7 +831,7 @@ class Applications():
                                 arraysOut.append(var)
                 # Check if there is any intent variables
                 if len(arraysIn) + len(arraysInOut) + len(arraysOut) == 0:
-                    break
+                    continue
 
                 # Add necessary module
                 if not printsMode:

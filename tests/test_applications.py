@@ -156,6 +156,40 @@ END MODULE MOD_MPPDB
         result = pft_mppdb.fortran
         assert result is not None
 
+    def test_add_mppdb_checks_after_sub_without_intent_arrays(self):
+        """A subroutine without REAL intent arrays must not stop the
+        instrumentation of the following subroutines."""
+        code = """
+MODULE MOD_MPPDB2
+    IMPLICIT NONE
+CONTAINS
+    SUBROUTINE NO_ARRAYS(K, X)
+        INTEGER, INTENT(IN) :: K
+        REAL, INTENT(OUT) :: X
+        X = REAL(K)
+    END SUBROUTINE NO_ARRAYS
+    SUBROUTINE WITH_ARRAYS(A, B)
+        REAL, INTENT(IN) :: A(:)
+        REAL, INTENT(OUT) :: B(:)
+        B(:) = A(:)
+    END SUBROUTINE WITH_ARRAYS
+END MODULE MOD_MPPDB2
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addMPPDB_CHECKS()
+            result = pft.fortran.upper()
+            pft.close()
+        first, second = result.split('SUBROUTINE WITH_ARRAYS', 1)
+        assert 'MPPDB_INITIALIZED' not in first
+        # Two blocks: IN at the beginning, OUT at the end
+        assert second.count('IF (MPPDB_INITIALIZED)') == 2
+        assert 'CALL MPPDB_CHECK(A' in second
+        assert 'CALL MPPDB_CHECK(B' in second
+
 
 class TestApplicationsPHYEX:
     """Tests for PHYEX-related methods."""
