@@ -120,6 +120,55 @@ END MODULE MOD_INDATA
         result = pft_indata.fortran
         assert '!$ACC' in result.upper() or '!$acc' in result.lower()
 
+    @staticmethod
+    def _addACCData(code):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addACCData()
+            result = pft.fortran.upper()
+            pft.close()
+        return result
+
+    def test_add_acc_data_after_sub_without_intent_arrays(self):
+        """A subroutine without intent arrays must not stop the
+        instrumentation of the following subroutines."""
+        result = self._addACCData("""
+MODULE MOD_INDATA2
+    IMPLICIT NONE
+CONTAINS
+    SUBROUTINE NO_ARRAYS(K)
+        INTEGER, INTENT(IN) :: K
+    END SUBROUTINE NO_ARRAYS
+    SUBROUTINE WITH_ARRAYS(A)
+        REAL, INTENT(IN) :: A(:)
+    END SUBROUTINE WITH_ARRAYS
+END MODULE MOD_INDATA2
+""")
+        first, second = result.split('SUBROUTINE WITH_ARRAYS', 1)
+        assert '!$ACC' not in first
+        assert '!$ACC DATA PRESENT ( A)' in second
+        assert '!$ACC END DATA' in second
+
+    def test_add_acc_data_lowercase_type(self):
+        """Derived-type arrays are excluded whatever the case of TYPE."""
+        result = self._addACCData("""
+MODULE MOD_INDATA3
+    IMPLICIT NONE
+    TYPE T_X
+        REAL :: R
+    END TYPE T_X
+CONTAINS
+    SUBROUTINE WITH_TYPE(A, YD)
+        real, intent(in) :: a(:)
+        type(t_x), intent(in) :: yd(:)
+    END SUBROUTINE WITH_TYPE
+END MODULE MOD_INDATA3
+""")
+        assert '!$ACC DATA PRESENT ( A)' in result
+
 
 class TestOpenaccAddRoutineSeq:
     """Tests for addACCRoutineSeq method."""

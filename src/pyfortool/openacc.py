@@ -269,12 +269,12 @@ class Openacc():
                 arraysIntent = []
                 for var in scope.varList:
                     # intent arrays, not of type TYPE (only REAL, INTEGER, CHARACTER)
-                    if var['arg'] and var['as'] and 'TYPE' not in var['t'] and \
+                    if var['arg'] and var['as'] and 'TYPE' not in var['t'].upper() and \
                        var['scopePath'] == scope.path:
                         arraysIntent.append(var['n'])
                 # Check if there is any intent variables
                 if len(arraysIntent) == 0:
-                    break
+                    continue
 
                 # 1) First !$acc data present()
                 listVar = "!$acc data present ( "
