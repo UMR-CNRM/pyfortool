@@ -167,6 +167,27 @@ END MODULE MOD_IMPL
         """Test addExplicitArrayBounds() runs."""
         pft_arrays.addExplicitArrayBounds()
 
+    def test_add_explicit_bounds_lowercase_character(self):
+        """Substrings of a lowercase 'character' variable are left untouched."""
+        code = """
+SUBROUTINE S(A)
+    REAL, INTENT(OUT) :: A(5)
+    character(len=10) :: s1
+    s1(:) = 'abc'
+    A(:) = 1.
+END SUBROUTINE S
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addExplicitArrayBounds()
+            result = pft.fortran
+            pft.close()
+        assert "s1(:) = 'abc'" in result
+        assert 'A(1:5) = 1.' in result
+
 
 class TestAddArrayParentheses:
     """Tests for addArrayParentheses() method."""
@@ -249,6 +270,32 @@ END MODULE MOD_AUTO
         after = pft_with_automatic_array.fortran
         assert 'ALLOCATABLE' in after
         assert 'ALLOCATE' in after
+
+    def test_modify_automatic_arrays_lowercase_character(self):
+        """Automatic arrays of a lowercase 'character' type are not transformed."""
+        code = """
+SUBROUTINE S(N)
+    INTEGER, INTENT(IN) :: N
+    character(len=3) :: c(n)
+    REAL :: Z(N)
+    c(:) = 'a'
+    Z(:) = 0.
+END SUBROUTINE S
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            number = pft.modifyAutomaticArrays(
+                declTemplate="{type}, DIMENSION({doubledotshape}), ALLOCATABLE :: {name}",
+                startTemplate="ALLOCATE({name}({shape}))",
+                endTemplate="DEALLOCATE({name})")
+            result = pft.fortran.upper()
+            pft.close()
+        assert number == 1
+        assert 'CHARACTER(LEN=3) :: C(N)' in result
+        assert 'ALLOCATE(C' not in result
 
 
 class TestRemoveUnusedLocalVar:

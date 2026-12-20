@@ -156,6 +156,71 @@ END MODULE MOD_MPPDB
         result = pft_mppdb.fortran
         assert result is not None
 
+    def test_add_mppdb_checks_after_sub_without_intent_arrays(self):
+        """A subroutine without REAL intent arrays must not stop the
+        instrumentation of the following subroutines."""
+        code = """
+MODULE MOD_MPPDB2
+    IMPLICIT NONE
+CONTAINS
+    SUBROUTINE NO_ARRAYS(K, X)
+        INTEGER, INTENT(IN) :: K
+        REAL, INTENT(OUT) :: X
+        X = REAL(K)
+    END SUBROUTINE NO_ARRAYS
+    SUBROUTINE WITH_ARRAYS(A, B)
+        REAL, INTENT(IN) :: A(:)
+        REAL, INTENT(OUT) :: B(:)
+        B(:) = A(:)
+    END SUBROUTINE WITH_ARRAYS
+END MODULE MOD_MPPDB2
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addMPPDB_CHECKS()
+            result = pft.fortran.upper()
+            pft.close()
+        first, second = result.split('SUBROUTINE WITH_ARRAYS', 1)
+        assert 'MPPDB_INITIALIZED' not in first
+        # Two blocks: IN at the beginning, OUT at the end
+        assert second.count('IF (MPPDB_INITIALIZED)') == 2
+        assert 'CALL MPPDB_CHECK(A' in second
+        assert 'CALL MPPDB_CHECK(B' in second
+
+    def test_add_mppdb_checks_mixed_case(self):
+        """Type and intent keywords must be recognised whatever their case."""
+        code = """
+MODULE MOD_MPPDB3
+    IMPLICIT NONE
+CONTAINS
+    SUBROUTINE MIXED_CASE(PA, PB, PC, PD)
+        real, dimension(:,:,:), INTENT(IN) :: pa
+        REAL, DIMENSION(:), intent(inout) :: PB
+        Real, Dimension(:), Intent(Out) :: PC
+        real, intent(in out) :: pd(:)
+        PB(:) = PB(:) + 1.
+        PC(:) = PB(:) + PD(:)
+    END SUBROUTINE MIXED_CASE
+END MODULE MOD_MPPDB3
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addMPPDB_CHECKS()
+            result = pft.fortran.upper()
+            pft.close()
+        assert result.count('IF (MPPDB_INITIALIZED)') == 2
+        # PA (IN) at the beginning, PC (OUT) at the end, PB and PD (INOUT) at both
+        assert result.count('CALL MPPDB_CHECK(PA') == 1
+        assert result.count('CALL MPPDB_CHECK(PB') == 2
+        assert result.count('CALL MPPDB_CHECK(PC') == 1
+        assert result.count('CALL MPPDB_CHECK(PD') == 2
+
 
 class TestApplicationsPHYEX:
     """Tests for PHYEX-related methods."""
@@ -474,3 +539,49 @@ END MODULE MODFOO
         assert 'CALL MZM_PHY(D, P2, P1)' in withParens
         # Necessary parenthesis are kept
         assert '=(P2(1:D%NIJT, 1:D%NKT)+P3(1:D%NIJT, 1:D%NKT))*P4' in withParens
+
+
+class TestMathFunctoBRFunc:
+    """Tests for the mathFunctoBRFunc method (power operator)."""
+
+    @staticmethod
+    def _transform(exponent):
+        code = f"""
+SUBROUTINE SUBFOO(X, Y)
+    REAL, INTENT(IN) :: X
+    REAL, INTENT(OUT) :: Y
+    Y = X**{exponent}
+END SUBROUTINE SUBFOO
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.mathFunctoBRFunc()
+            result = pft.fortran
+            pft.close()
+            return result
+
+    @pytest.mark.parametrize('exponent, power', [
+        ('2', 2), ('3', 3), ('4', 4), ('2.', 2), ('3.', 3), ('4.', 4),
+        ('2.0', 2), ('3.0', 3), ('4.0', 4), ('0.2E1', 2), ('2.D0', 2),
+        ('2._JPRB', 2), ('3_JPIM', 3),
+    ])
+    def test_integer_power(self, exponent, power):
+        """Literal exponents equal to 2, 3 or 4 are converted into BR_Pn."""
+        result = self._transform(exponent)
+        assert f'Y = BR_P{power}(X)' in result
+        assert 'BR_POW' not in result
+        assert 'MODI_BITREP' in result
+
+    @pytest.mark.parametrize('exponent', [
+        '0.3', '.3', '0.03', '00.3', '0.2', '0.02', '0.4', '0.04', '0.0004',
+        '0.30', '0.5', '1.5', '5', '5.', '1.', '0.', '22.',
+        '0.3E0', '3.E-1', '0.3D0', '0.3_JPRB', '0.5_8', '(0.3)', 'X',
+    ])
+    def test_real_power(self, exponent):
+        """Other exponents are converted into BR_POW, keeping the exponent unchanged."""
+        result = self._transform(exponent)
+        assert f'Y = BR_POW(X,{exponent})' in result
+        assert 'BR_P2' not in result and 'BR_P3' not in result and 'BR_P4' not in result
