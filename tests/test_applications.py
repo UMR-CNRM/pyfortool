@@ -190,6 +190,37 @@ END MODULE MOD_MPPDB2
         assert 'CALL MPPDB_CHECK(A' in second
         assert 'CALL MPPDB_CHECK(B' in second
 
+    def test_add_mppdb_checks_mixed_case(self):
+        """Type and intent keywords must be recognised whatever their case."""
+        code = """
+MODULE MOD_MPPDB3
+    IMPLICIT NONE
+CONTAINS
+    SUBROUTINE MIXED_CASE(PA, PB, PC, PD)
+        real, dimension(:,:,:), INTENT(IN) :: pa
+        REAL, DIMENSION(:), intent(inout) :: PB
+        Real, Dimension(:), Intent(Out) :: PC
+        real, intent(in out) :: pd(:)
+        PB(:) = PB(:) + 1.
+        PC(:) = PB(:) + PD(:)
+    END SUBROUTINE MIXED_CASE
+END MODULE MOD_MPPDB3
+"""
+        with tempfile.TemporaryDirectory() as tmpdir:
+            fpath = os.path.join(tmpdir, 'test.F90')
+            with open(fpath, 'w') as f:
+                f.write(code)
+            pft = PYFT(fpath)
+            pft.addMPPDB_CHECKS()
+            result = pft.fortran.upper()
+            pft.close()
+        assert result.count('IF (MPPDB_INITIALIZED)') == 2
+        # PA (IN) at the beginning, PC (OUT) at the end, PB and PD (INOUT) at both
+        assert result.count('CALL MPPDB_CHECK(PA') == 1
+        assert result.count('CALL MPPDB_CHECK(PB') == 2
+        assert result.count('CALL MPPDB_CHECK(PC') == 1
+        assert result.count('CALL MPPDB_CHECK(PD') == 2
+
 
 class TestApplicationsPHYEX:
     """Tests for PHYEX-related methods."""

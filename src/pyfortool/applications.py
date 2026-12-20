@@ -812,8 +812,8 @@ class Applications():
                 arraysIn, arraysInOut, arraysOut = [], [], []
                 if not printsMode:
                     for var in scope.varList:
-                        if var['arg'] and var['as'] and 'TYPE' not in var['t'] and \
-                           'REAL' in var['t'] and var['scopePath'] == scope.path:
+                        if var['arg'] and var['as'] and 'TYPE' not in var['t'].upper() and \
+                           'REAL' in var['t'].upper() and var['scopePath'] == scope.path:
                             if var['i'] == 'IN':
                                 arraysIn.append(var)
                             if var['i'] == 'INOUT':
@@ -822,7 +822,7 @@ class Applications():
                                 arraysOut.append(var)
                 else:
                     for var in scope.varList:
-                        if not var['t'] or var['t'] and 'TYPE' not in var['t']:
+                        if not var['t'] or var['t'] and 'TYPE' not in var['t'].upper():
                             if var['i'] == 'IN':
                                 arraysIn.append(var)
                             if var['i'] == 'INOUT':

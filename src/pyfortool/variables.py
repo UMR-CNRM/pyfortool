@@ -184,7 +184,8 @@ class VarList():
                 tSpec = alltext(declStmt.find('.//{*}_T-spec_'))
                 iSpec = declStmt.find('.//{*}intent-spec')
                 if iSpec is not None:
-                    iSpec = iSpec.text
+                    # Intent is a keyword: normalise its case (and 'IN OUT' into 'INOUT')
+                    iSpec = iSpec.text.upper().replace(' ', '')
                 optSpec = False
                 allocatable = False
                 parameter = False
